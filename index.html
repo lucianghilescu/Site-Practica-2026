@@ -1,0 +1,1742 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>RAPORT PRACTICĂ</title>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;600&family=Syne:wght@400;600;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <style>
+    
+    .prob-tabs {
+      display: flex;
+      gap: 8px;
+      flex-wrap: wrap;
+      margin-bottom: 28px;
+    }
+    .prob-tab {
+      background: none;
+      border: 1.5px solid var(--ink, #111);
+      color: var(--ink, #111);
+      font-family: 'IBM Plex Mono', monospace;
+      font-size: 12px;
+      padding: 6px 14px;
+      cursor: pointer;
+      letter-spacing: .04em;
+      transition: background .15s, color .15s;
+    }
+    .prob-tab.active {
+      background: var(--ink, #111);
+      color: #fff;
+    }
+    .prob-panel { display: none; }
+    .prob-panel.active { display: block; }
+
+    
+    .code-toggle {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      margin: 20px 0 0 0;
+    }
+    .code-toggle .code-bar {
+      margin: 0;
+      border-radius: 6px 6px 0 0;
+      flex-shrink: 0;
+    }
+    .toggle-btn {
+      background: none;
+      border: 1.5px solid var(--ink, #111);
+      color: var(--ink, #111);
+      font-family: 'IBM Plex Mono', monospace;
+      font-size: 11px;
+      padding: 4px 12px;
+      cursor: pointer;
+      letter-spacing: .05em;
+      transition: background .15s, color .15s;
+    }
+    .toggle-btn:hover {
+      background: var(--ink, #111);
+      color: #fff;
+    }
+    .collapsible-code {
+      max-height: 0 !important;
+      overflow: hidden;
+      transition: max-height .4s ease;
+    }
+    .collapsible-code.open {
+      max-height: 99999px !important;
+    }
+    .code-wrap pre {
+      font-family: 'IBM Plex Mono', monospace;
+      font-size: 13px;
+      line-height: 1.7;
+      padding: 20px;
+      color: #d4d4d4;
+      overflow-x: auto;
+      white-space: pre;
+    }
+    h2.impl-h {
+      font-size: 22px;
+      font-weight: 800;
+      margin: 36px 0 16px;
+      letter-spacing: -0.01em;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <nav>
+    <button class="active" onclick="show('descriere', this)">Stagiar</button>
+    <button onclick="show('activitati', this)">Activități</button>
+    <button onclick="show('probleme', this)">Probleme</button>
+    <button onclick="show('unitate', this)">Unitate</button>
+    <button onclick="show('experiente', this)">Experiențe</button>
+  </nav>
+</header>
+
+<div class="ticker">
+  <div class="ticker-inner">★ RAPORTUL PRACTICII DE INSTRUIRE 2026 ★</div>
+</div>
+
+<section id="descriere" class="active">
+  <div class="page-title">Descrierea stagiarului</div>
+  <h1 class="big">Ghilescu Lucian</h1>
+
+  <div class="card">
+    <div class="info-grid">
+      <div class="info-item"><label>Nume & Prenume</label><span>Ghilescu Lucian</span></div>
+      <div class="info-item"><label>Vârsta</label><span>18 ANI</span></div>
+      <div class="info-item"><label>Grupa</label><span>DW2412</span></div>
+      <div class="info-item"><label>Instituția</label><span>Centrul de Excelență în Economie și Finanțe</span></div>
+    </div>
+  </div>
+
+  <h2 class="section-h">Despre mine</h2>
+  <div class="card">
+    <p>Sunt elev în cadrul grupei DW2412 din Centrul de Excelență în Economie și Finanțe și pe parcursul practicii m-am concentrat pe rezolvarea problemelor algoritmice în C++ și pe aprofundarea conceptelor de programare orientată pe obiecte. Sunt interesat de dezvoltarea software și de algoritmică, domeniile pe care vreau să le aprofundez în continuare.</p>
+  </div>
+
+  <h2 class="section-h">Competențe</h2>
+  <div class="card">
+    <p>Limbaje cu care am lucrat pe parcursul anilor de studiu și limbaje pe care le-am învățat personal puțin:</p>
+    <div class="tags">
+      <span class="tag blue">C++</span>
+      <span class="tag blue">C#</span>
+      <span class="tag blue">HTML</span>
+      <span class="tag blue">CSS</span>
+      <span class="tag red">JavaScript</span>
+    </div>
+  </div>
+</section>
+
+<section id="activitati">
+  <div class="page-title">Planificarea activităților zilnice</div>
+  <h1 class="big">Raport activitate</h1>
+
+  <div class="day-log">
+    <div class="day-label">Ziua 1 (25.05.2026)</div>
+    <h3>Problema 9 POO</h3>
+    <div class="day-meta"><span><b>Obiectiv:</b> Rezolvarea problemei</div>
+    <span class="badge">✔ Realizat cu succes</span>
+  </div>
+
+  <div class="day-log">
+    <div class="day-label">Ziua 2 (26.05.2026)</div>
+    <h3>Problema 20 POO</h3>
+    <div class="day-meta"><span><b>Obiectiv:</b> Rezolvarea problemei</div>
+    <span class="badge">✔ Realizat cu succes</span>
+  </div>
+
+  <div class="day-log">
+    <div class="day-label">Ziua 3 (27.05.2026)</div>
+    <h3>Problemele M1.8 & M2.12 </h3>
+    <div class="day-meta"><span><b>Obiectiv:</b> Rezolvare problemelor</div>
+    <span class="badge">✔ Realizat cu succes</span>
+  </div>
+
+  <div class="day-log">
+    <div class="day-label">Ziua 4 (28.06.2026)</div>
+    <h3>Problemele M3.12 & M3.40</h3>
+    <div class="day-meta"><span><b>Obiectiv:</b> Rezolvarea problemelor</div>
+    <span class="badge">✔ Realizat cu succes</span>
+  </div>
+
+  <div class="day-log">
+    <div class="day-label">Ziua 5 (29.06.2026)</div>
+    <h3>Problemele M4.1 & M5.14</h3>
+    <div class="day-meta"><span><b>Obiectiv:</b>Rezolvarea problemelor</div>
+    <span class="badge">✔ Realizat cu succes</span>
+  </div>
+
+  <div class="day-log">
+    <div class="day-label">Ziua 6 (02.06.2026)</div>
+    <h3>Problemele M6.12 & M6.15</h3>
+    <div class="day-meta"><span><b>Obiectiv:</b>Rezolvarea problemelor</div>
+    <span class="badge">✔ Realizat cu succes</span>
+  </div>
+
+  <div class="day-log">
+    <div class="day-label">Ziua 7 (03.06.2026)</div>
+    <h3>Problemă independentă</h3>
+    <div class="day-meta"><span><b>Obiectiv:</b> Rezolvarea problemei</div>
+    <span class="badge">✔ Realizat cu succes</span>
+  </div>
+
+  <div class="day-log">
+    <div class="day-label">Ziua 8 (04.06.2026)</div>
+    <h3>Planificarea raportului</h3>
+    <div class="day-meta"><span><b>Obiectiv:</b>Începutul lucrului la site</div>
+    <span class="badge">✔ Realizat cu succes</span>
+  </div>
+
+  <div class="day-log">
+    <div class="day-label">Ziua 9 (05.06.2026)</div>
+    <h3>Completarea rapotrului</h3>
+    <div class="day-meta"><span><b>Obiectiv:</b>Finisarea lucrului la site</div>
+    <span class="badge">✔ Finalizat</span>
+  </div>
+
+  <div class="day-log">
+    <div class="day-label">Ziua 10 (08.06.2026)</div>
+    <h3>Completarea agendei</h3>
+    <div class="day-meta"><span><b>Obiectiv:</b> Redactare agendă</div>
+    <span class="badge">✔ Finalizat</span>
+  </div>
+</section>
+
+<section id="probleme">
+  <div class="page-title">Rezolvarea problemelor</div>
+  <h1 class="big">Probleme rezolvate</h1>
+
+  <div class="prob-tabs">
+    <button class="prob-tab active" onclick="showProb('p9', this)">POO 9</button>
+    <button class="prob-tab" onclick="showProb('p20', this)">POO 20</button>
+    <button class="prob-tab" onclick="showProb('pm1.8', this)">TP M1.8</button>
+    <button class="prob-tab" onclick="showProb('pm2.12', this)">TP M2.12</button>
+    <button class="prob-tab" onclick="showProb('pm3.12', this)">TP M3.12</button>
+    <button class="prob-tab" onclick="showProb('pm3.40', this)">TP M3.40</button>
+    <button class="prob-tab" onclick="showProb('pm4.1', this)">TP M4.1</button>
+    <button class="prob-tab" onclick="showProb('pm5.14', this)">TP M5.14</button>
+    <button class="prob-tab" onclick="showProb('pm6.12', this)">TP M6.12</button>
+    <button class="prob-tab" onclick="showProb('pm6.15', this)">TP M6.15</button>
+  </div>
+  <div class="prob-panel active" id="p9">
+    <h2 class="section-h">POO 9 · Gestiunea grilei programelor TV</h2>
+
+    <div class="problem-box">
+      <strong>Condiția problemei:</strong><br><br>
+      Se considera o firma de televiziune prin cablu care ofera un numar N de posturi.
+      Fiecare canal de televiziune are o anumita frecventa pe care este receptionat, anumite zile ale saptamanii alocate
+      unei eventuale revizii, un program pentru fiecare zi a saptamanii, fiecare emisiune din cadrul programului fiind
+      caracterizata prin:<br><br>
+      1. genul emisiunii (de exemplu divertisment, cultural etc.);<br>
+      2. publicul ținta (tinerii sub 18 ani de exemplu);<br>
+      3. ora difuzarii;<br>
+      4. durata;<br>
+      5. tipul emisiunii (live sau înregistrata).<br><br>
+      Sa se realizeze o aplicatie care studiaza programul fiecarui canal in parte si determina in cadrul unei saptamanii de emisie:<br><br>
+      1. tipul acestuia (de exemplu cultural daca majoritatea emisiunilor au un astfel de caracter);<br>
+      2. durata medie a emisiunilor;<br>
+      3. numarul de emisiuni live, respectiv numarul de emisiuni inregistrate;<br>
+      4. publicul tinta al respectivului post de televiziune;<br>
+      5. determinarea orei preponderente pentru un anumit gen de emisiune.<br><br>
+      Pe baza acestui studiu realizat la nivelul fiecarui post de televiziune, aplicatia va genera o situatie globala
+      privind tipul celor N canale difuzate de respectiva firma de cablu, acoperirea publicului privit prin perspectiva
+      publicului declarat ca tinta.
+    </div>
+
+    <h2 class="impl-h">Implementare C#</h2>
+
+    <div class="code-toggle">
+      <div class="code-bar">problema9.cs</div>
+      <button class="toggle-btn" onclick="toggleCode('code9', this)">▶ Afișează codul</button>
+    </div>
+    <div class="collapsible-code" id="code9">
+      <div class="code-wrap">
+        <pre>using System;
+using System.Collections.Generic;
+
+class Emisiune
+{
+    public string Gen;
+    public string PublicTinta;
+    public string OraDifuzare;
+    public int Durata;
+    public string Tip;
+
+    public Emisiune(string gen, string publicTinta, string ora, int durata, string tip)
+    {
+        Gen = gen;
+        PublicTinta = publicTinta;
+        OraDifuzare = ora;
+        Durata = durata;
+        Tip = tip;
+    }
+}
+
+class CanalTV
+{
+    public string Nume;
+    public double Frecventa;
+
+    public List&lt;string&gt; ZileRevizie = new List&lt;string&gt;();
+
+    public List&lt;Emisiune&gt; Luni = new List&lt;Emisiune&gt;();
+    public List&lt;Emisiune&gt; Marti = new List&lt;Emisiune&gt;();
+    public List&lt;Emisiune&gt; Miercuri = new List&lt;Emisiune&gt;();
+    public List&lt;Emisiune&gt; Joi = new List&lt;Emisiune&gt;();
+    public List&lt;Emisiune&gt; Vineri = new List&lt;Emisiune&gt;();
+    public List&lt;Emisiune&gt; Sambata = new List&lt;Emisiune&gt;();
+    public List&lt;Emisiune&gt; Duminica = new List&lt;Emisiune&gt;();
+
+    public CanalTV(string nume, double frecventa)
+    {
+        Nume = nume;
+        Frecventa = frecventa;
+    }
+
+    public List&lt;Emisiune&gt; ToateEmisiunile()
+    {
+        List&lt;Emisiune&gt; toate = new List&lt;Emisiune&gt;();
+        toate.AddRange(Luni);
+        toate.AddRange(Marti);
+        toate.AddRange(Miercuri);
+        toate.AddRange(Joi);
+        toate.AddRange(Vineri);
+        toate.AddRange(Sambata);
+        toate.AddRange(Duminica);
+        return toate;
+    }
+
+    public string TipCanal()
+    {
+        Dictionary&lt;string, int&gt; genuri = new Dictionary&lt;string, int&gt;();
+        foreach (Emisiune e in ToateEmisiunile())
+        {
+            if (genuri.ContainsKey(e.Gen))
+                genuri[e.Gen]++;
+            else
+                genuri[e.Gen] = 1;
+        }
+        string tip = "";
+        int maxim = 0;
+        foreach (var g in genuri)
+        {
+            if (g.Value &gt; maxim)
+            {
+                maxim = g.Value;
+                tip = g.Key;
+            }
+        }
+        return tip;
+    }
+
+    public int DurataMedie()
+    {
+        int suma = 0;
+        foreach (Emisiune e in ToateEmisiunile())
+            suma += e.Durata;
+        return suma / ToateEmisiunile().Count;
+    }
+
+    public void NumarTipuri(out int live, out int inregistrate)
+    {
+        live = 0;
+        inregistrate = 0;
+        foreach (Emisiune e in ToateEmisiunile())
+        {
+            if (e.Tip == "live")
+                live++;
+            else
+                inregistrate++;
+        }
+    }
+
+    public string PublicPrincipal()
+    {
+        Dictionary&lt;string, int&gt; publicuri = new Dictionary&lt;string, int&gt;();
+        foreach (Emisiune e in ToateEmisiunile())
+        {
+            if (publicuri.ContainsKey(e.PublicTinta))
+                publicuri[e.PublicTinta]++;
+            else
+                publicuri[e.PublicTinta] = 1;
+        }
+        string publicTinta = "";
+        int maxim = 0;
+        foreach (var p in publicuri)
+        {
+            if (p.Value &gt; maxim)
+            {
+                maxim = p.Value;
+                publicTinta = p.Key;
+            }
+        }
+        return publicTinta;
+    }
+
+    public string OraPredominanta(string genCautat)
+    {
+        Dictionary&lt;string, int&gt; ore = new Dictionary&lt;string, int&gt;();
+        foreach (Emisiune e in ToateEmisiunile())
+        {
+            if (e.Gen == genCautat)
+            {
+                if (ore.ContainsKey(e.OraDifuzare))
+                    ore[e.OraDifuzare]++;
+                else
+                    ore[e.OraDifuzare] = 1;
+            }
+        }
+        string ora = "";
+        int maxim = 0;
+        foreach (var o in ore)
+        {
+            if (o.Value &gt; maxim)
+            {
+                maxim = o.Value;
+                ora = o.Key;
+            }
+        }
+        return ora;
+    }
+}
+
+class Program
+{
+    static void Main()
+    {
+        List&lt;CanalTV&gt; canale = new List&lt;CanalTV&gt;();
+
+        CanalTV c1 = new CanalTV("ProTV", 101.5);
+        c1.ZileRevizie.Add("Duminica");
+        c1.Luni.Add(new Emisiune("documentar", "Adolescentii &amp; Adultii", "18:00", 60, "live"));
+        c1.Marti.Add(new Emisiune("divertisment", "Adultii", "20:00", 90, "inregistrata"));
+        c1.Miercuri.Add(new Emisiune("stiri", "Tot Publicul", "19:00", 30, "live"));
+        c1.Joi.Add(new Emisiune("telenovele", "Adultii", "21:00", 120, "inregistrata"));
+        c1.Vineri.Add(new Emisiune("film", "Adultii", "22:00", 100, "live"));
+        c1.Sambata.Add(new Emisiune("sport", "Tot Publicul", "17:00", 140, "live"));
+        c1.Duminica.Add(new Emisiune("muzica", "Tineri", "16:00", 80, "inregistrata"));
+
+        CanalTV c2 = new CanalTV("MINIMAX", 102.3);
+        c2.ZileRevizie.Add("Sambata");
+        c2.Luni.Add(new Emisiune("desene animate", "Copii", "10:00", 30, "inregistrata"));
+        c2.Marti.Add(new Emisiune("educatie", "Copii", "12:00", 60, "live"));
+        c2.Miercuri.Add(new Emisiune("divertisment", "Copii &amp; Adolescentii", "13:00", 60, "inregistrata"));
+        c2.Joi.Add(new Emisiune("documentar", "Copii &amp; Adolescentii", "14:00", 80, "inregistrata"));
+        c2.Vineri.Add(new Emisiune("aventura", "Copii", "15:00", 50, "live"));
+        c2.Sambata.Add(new Emisiune("animatie", "Copii", "11:00", 40, "inregistrata"));
+        c2.Duminica.Add(new Emisiune("comedie", "Copii &amp; Adolescentii", "09:00", 70, "live"));
+
+        canale.Add(c1);
+        canale.Add(c2);
+
+        foreach (CanalTV c in canale)
+        {
+            Console.WriteLine("Canal: " + c.Nume);
+            Console.WriteLine("Frecventa: " + c.Frecventa);
+            Console.WriteLine("Zile revizie:");
+            foreach (string zi in c.ZileRevizie)
+                Console.WriteLine(zi);
+            Console.WriteLine();
+            Console.WriteLine("Tip canal: " + c.TipCanal());
+            Console.WriteLine("Durata medie: " + c.DurataMedie() + " min");
+            int live, inregistrate;
+            c.NumarTipuri(out live, out inregistrate);
+            Console.WriteLine("Emisiuni live: " + live);
+            Console.WriteLine("Emisiuni inregistrate: " + inregistrate);
+            Console.WriteLine("Public principal: " + c.PublicPrincipal());
+            Console.WriteLine("Ora predominanta pentru divertisment: " + c.OraPredominanta("divertisment"));
+            Console.WriteLine();
+        }
+
+        Console.WriteLine("SITUATIE GLOBALA");
+        Dictionary&lt;string, int&gt; tipuriCanale = new Dictionary&lt;string, int&gt;();
+        Dictionary&lt;string, int&gt; publicuriGlobale = new Dictionary&lt;string, int&gt;();
+
+        foreach (CanalTV c in canale)
+        {
+            string tip = c.TipCanal();
+            if (tipuriCanale.ContainsKey(tip))
+                tipuriCanale[tip]++;
+            else
+                tipuriCanale[tip] = 1;
+            foreach (Emisiune e in c.ToateEmisiunile())
+            {
+                if (publicuriGlobale.ContainsKey(e.PublicTinta))
+                    publicuriGlobale[e.PublicTinta]++;
+                else
+                    publicuriGlobale[e.PublicTinta] = 1;
+            }
+        }
+
+        Console.WriteLine("Tipuri de canale:");
+        foreach (var t in tipuriCanale)
+            Console.WriteLine(t.Key + " -> " + t.Value);
+
+        Console.WriteLine();
+        Console.WriteLine("Acoperire public:");
+        foreach (var p in publicuriGlobale)
+            Console.WriteLine(p.Key + " -> " + p.Value);
+    }
+}</pre>
+      </div>
+    </div>
+  </div>
+
+  <div class="prob-panel" id="p20">
+    <h2 class="section-h">POO 20 · Magazin componente PC</h2>
+
+    <div class="problem-box">
+      <strong>Condiția problemei:</strong><br><br>
+      Sa se realizeze un program care sa asigure gestiunea unui magazin de componente PC (procesoare, placi de
+      baza, memorii, hdd-uri etc.). Fiecare componenta contine urmatoarele campuri: cod_produs, pret, marca,
+      an_fabricatie, garantie, producator, tara_provenienta, stoc (0 - daca nu se afla in stoc, &gt;0 - cate sunt in stoc).<br><br>
+      La pornirea aplicatiei va fi afisat urmatorul meniu:<br><br>
+      1. Incarcare din fisier a componentelor din magazin.<br>
+      2. Adaugare produs nou la o anumita componenta introdusa de la tastatura.<br>
+      3. Vanzare produs (stoc = stoc - 1).<br>
+      4. Stergere anumit produs dupa cod_produs.<br>
+      5. Incarcare stoc (refacerea stocului la un anumit produs, cautat in prealabil dupa cod).<br>
+      6. Sa se calculeze totalul in lei pentru o anumita categorie (suma produselor stoc*pret de la o anumita componenta).<br>
+      7. Afisare pret pentru anumite produse cautate dupa marca.<br>
+      8. Salvare componente in fisier.<br>
+      9. Iesire.<br><br>
+      Aplicatia va fi implementata folosind clase sablon.
+    </div>
+
+    <h2 class="impl-h">Implementare C#</h2>
+
+    <div class="code-toggle">
+      <div class="code-bar">problema20.cs</div>
+      <button class="toggle-btn" onclick="toggleCode('code20', this)">▶ Afișează codul</button>
+    </div>
+    <div class="collapsible-code" id="code20">
+      <div class="code-wrap">
+        <pre>using System;
+using System.Collections.Generic;
+using System.IO;
+
+class Componenta
+{
+    public string CodProdus;
+    public double Pret;
+    public string Marca;
+    public int AnFabricatie;
+    public int Garantie;
+    public string Producator;
+    public string TaraProveninta;
+    public int Stoc;
+    public string Categorie;
+
+    public Componenta(string cod, double pret, string marca, int an, int garantie, string producator, string tara, int stoc, string categorie)
+    {
+        CodProdus = cod;
+        Pret = pret;
+        Marca = marca;
+        AnFabricatie = an;
+        Garantie = garantie;
+        Producator = producator;
+        TaraProveninta = tara;
+        Stoc = stoc;
+        Categorie = categorie;
+    }
+}
+
+class MagazinPC
+{
+    public string NumeCategorie;
+    public List&lt;Componenta&gt; Produse = new List&lt;Componenta&gt;();
+
+    public MagazinPC(string nume)
+    {
+        NumeCategorie = nume;
+    }
+}
+
+class Program
+{
+    static List&lt;MagazinPC&gt; categorii = new List&lt;MagazinPC&gt;();
+
+    static void Main()
+    {
+        int optiune;
+        do
+        {
+            Console.WriteLine("\n=== MAGAZIN ONLINE COMPONENTE PC ===");
+            Console.WriteLine("1. Incarcare din fisier(fisier.txt)");
+            Console.WriteLine("2. Adauga produs nou");
+            Console.WriteLine("3. Vinde produs");
+            Console.WriteLine("4. Sterge produs dupa cod");
+            Console.WriteLine("5. Incarca stocul");
+            Console.WriteLine("6. Suma totala in lei pentru o categorie");
+            Console.WriteLine("7. Afisare pret dupa marca");
+            Console.WriteLine("8. Salvare in fisier (fisier.txt)");
+            Console.WriteLine("9. Iesire");
+            Console.WriteLine("10. Afisare toate produsele");
+            Console.Write("Alege optiunea: ");
+            optiune = int.Parse(Console.ReadLine());
+
+            if (optiune == 1) IncarcaredinFisier();
+            else if (optiune == 2) AdaugareProdusCuCategorie();
+            else if (optiune == 3) VanzareProdus();
+            else if (optiune == 4) StergereProdus();
+            else if (optiune == 5) IncarcareStoc();
+            else if (optiune == 6) TotalCategorie();
+            else if (optiune == 7) AfisarePretDupaMarca();
+            else if (optiune == 8) SalvareInFisier();
+            else if (optiune == 9) Console.WriteLine("Ceaw!");
+            else if (optiune == 10) AfisareToateProdusele();
+            else Console.WriteLine("Optiune invalida!");
+
+        } while (optiune != 9);
+    }
+
+    static MagazinPC GasesteCategorie(string nume)
+    {
+        foreach (MagazinPC m in categorii)
+            if (m.NumeCategorie == nume) return m;
+        return null;
+    }
+
+    static Componenta GasesteProdus(string cod)
+    {
+        foreach (MagazinPC m in categorii)
+            foreach (Componenta c in m.Produse)
+                if (c.CodProdus == cod) return c;
+        return null;
+    }
+
+    static void IncarcaredinFisier()
+    {
+        Console.Write("Introduceti numele fisierului: ");
+        string fisier = Console.ReadLine();
+        if (!File.Exists(fisier))
+        {
+            Console.WriteLine("Fisierul nu exista!");
+            return;
+        }
+        string[] linii = File.ReadAllLines(fisier);
+        foreach (string linie in linii)
+        {
+            string[] parti = linie.Split(',');
+            if (parti.Length == 9)
+            {
+                string cod = parti[0];
+                double pret = double.Parse(parti[1]);
+                string marca = parti[2];
+                int an = int.Parse(parti[3]);
+                int garantie = int.Parse(parti[4]);
+                string producator = parti[5];
+                string tara = parti[6];
+                int stoc = int.Parse(parti[7]);
+                string categorie = parti[8];
+                Componenta comp = new Componenta(cod, pret, marca, an, garantie, producator, tara, stoc, categorie);
+                MagazinPC cat = GasesteCategorie(categorie);
+                if (cat == null)
+                {
+                    cat = new MagazinPC(categorie);
+                    categorii.Add(cat);
+                }
+                cat.Produse.Add(comp);
+            }
+        }
+        Console.WriteLine("Datele au fost incarcate!");
+    }
+
+    static void AdaugareProdusCuCategorie()
+    {
+        Console.Write("Categorie: ");
+        string categorie = Console.ReadLine();
+        Console.Write("Cod produs: ");
+        string cod = Console.ReadLine();
+        Console.Write("Pret: ");
+        double pret = double.Parse(Console.ReadLine());
+        Console.Write("Marca: ");
+        string marca = Console.ReadLine();
+        Console.Write("An fabricatie: ");
+        int an = int.Parse(Console.ReadLine());
+        Console.Write("Garantie (luni): ");
+        int garantie = int.Parse(Console.ReadLine());
+        Console.Write("Producator: ");
+        string producator = Console.ReadLine();
+        Console.Write("Tara de provenienta: ");
+        string tara = Console.ReadLine();
+        Console.Write("Stoc: ");
+        int stoc = int.Parse(Console.ReadLine());
+        Componenta comp = new Componenta(cod, pret, marca, an, garantie, producator, tara, stoc, categorie);
+        MagazinPC cat = GasesteCategorie(categorie);
+        if (cat == null)
+        {
+            cat = new MagazinPC(categorie);
+            categorii.Add(cat);
+        }
+        cat.Produse.Add(comp);
+        Console.WriteLine("Produsul a fost adaugat in lista!");
+    }
+
+    static void VanzareProdus()
+    {
+        Console.Write("Introduceti codul produsului: ");
+        string cod = Console.ReadLine();
+        Componenta comp = GasesteProdus(cod);
+        if (comp == null)
+        {
+            Console.WriteLine("Produsul nu a fost gasit!");
+            return;
+        }
+        if (comp.Stoc == 0)
+        {
+            Console.WriteLine("Produsul nu este in stoc momentan!");
+            return;
+        }
+        comp.Stoc = comp.Stoc - 1;
+        Console.WriteLine("Vanzare efectuata! Stoc ramas: " + comp.Stoc);
+    }
+
+    static void StergereProdus()
+    {
+        Console.Write("Introduceti codul produsului de sters: ");
+        string cod = Console.ReadLine();
+        foreach (MagazinPC m in categorii)
+        {
+            foreach (Componenta c in m.Produse)
+            {
+                if (c.CodProdus == cod)
+                {
+                    m.Produse.Remove(c);
+                    Console.WriteLine("Produsul a fost sters!");
+                    return;
+                }
+            }
+        }
+        Console.WriteLine("Produsul nu a fost gasit!");
+    }
+
+    static void IncarcareStoc()
+    {
+        Console.Write("Introduceti codul produsului: ");
+        string cod = Console.ReadLine();
+        Componenta comp = GasesteProdus(cod);
+        if (comp == null)
+        {
+            Console.WriteLine("Produsul nu a fost gasit!");
+            return;
+        }
+        Console.WriteLine("Stoc curent: " + comp.Stoc);
+        Console.Write("Introduceti cantitatea de adaugat: ");
+        int cantitate = int.Parse(Console.ReadLine());
+        comp.Stoc = comp.Stoc + cantitate;
+        Console.WriteLine("Stoc actualizat: " + comp.Stoc);
+    }
+
+    static void TotalCategorie()
+    {
+        Console.Write("Introduceti categoria: ");
+        string categorie = Console.ReadLine();
+        MagazinPC cat = GasesteCategorie(categorie);
+        if (cat == null)
+        {
+            Console.WriteLine("Categoria nu a fost gasita!");
+            return;
+        }
+        double total = 0;
+        foreach (Componenta c in cat.Produse)
+            total = total + c.Stoc * c.Pret;
+        Console.WriteLine("Total valoare stoc pentru categoria " + categorie + ": " + total + " lei");
+    }
+
+    static void AfisarePretDupaMarca()
+    {
+        Console.Write("Introduceti marca: ");
+        string marca = Console.ReadLine();
+        bool gasit = false;
+        foreach (MagazinPC m in categorii)
+        {
+            foreach (Componenta c in m.Produse)
+            {
+                if (c.Marca == marca)
+                {
+                    Console.WriteLine("Cod: " + c.CodProdus + " | Categorie: " + c.Categorie + " | Pret: " + c.Pret + " lei | Stoc: " + c.Stoc);
+                    gasit = true;
+                }
+            }
+        }
+        if (!gasit)
+            Console.WriteLine("Nu s-au gasit produse cu marca " + marca);
+    }
+
+    static void SalvareInFisier()
+    {
+        Console.Write("Introduceti numele fisierului: ");
+        string fisier = Console.ReadLine();
+        List&lt;string&gt; linii = new List&lt;string&gt;();
+        foreach (MagazinPC m in categorii)
+        {
+            foreach (Componenta c in m.Produse)
+            {
+                string linie = c.CodProdus + "," + c.Pret + "," + c.Marca + "," + c.AnFabricatie + "," + c.Garantie + "," + c.Producator + "," + c.TaraProveninta + "," + c.Stoc + "," + c.Categorie;
+                linii.Add(linie);
+            }
+        }
+        File.WriteAllLines(fisier, linii);
+        Console.WriteLine("Datele au fost salvate in fisier!");
+    }
+
+    static void AfisareToateProdusele()
+    {
+        if (categorii.Count == 0)
+        {
+            Console.WriteLine("Nu exista produse incarcate!");
+            return;
+        }
+        foreach (MagazinPC m in categorii)
+        {
+            Console.WriteLine("\n--- Categorie: " + m.NumeCategorie + " ---");
+            if (m.Produse.Count == 0)
+                Console.WriteLine("Nu sunt produse disponibile din aceasta categorie.");
+            foreach (Componenta c in m.Produse)
+            {
+                Console.WriteLine("  Cod: " + c.CodProdus);
+                Console.WriteLine("  Marca: " + c.Marca);
+                Console.WriteLine("  Pret: " + c.Pret + " lei");
+                Console.WriteLine("  An fabricatie: " + c.AnFabricatie);
+                Console.WriteLine("  Garantie: " + c.Garantie + " luni");
+                Console.WriteLine("  Producator: " + c.Producator);
+                Console.WriteLine("  Tara: " + c.TaraProveninta);
+                if (c.Stoc == 0)
+                    Console.WriteLine("  Stoc: INDISPONIBIL");
+                else
+                    Console.WriteLine("  Stoc: " + c.Stoc + " bucati");
+                Console.WriteLine();
+            }
+        }
+    }
+}</pre>
+      </div>
+    </div>
+  </div>
+
+  <div class="prob-panel" id="pm1.8">
+    <h2 class="section-h">Problema M1.8 - Tehnica Trierii</h2>
+
+    <div class="problem-box">
+      <strong>Condiția problemei:</strong><br><br>
+      Într-o pușculiță se află N monede de diferite valori cu greutatea totală G grame. Greutatea fiecărei
+      monede de o anumită valoare este dată în tabelul ce urmează.
+        <br>
+      Valoarea monedei, lei 
+      <br> 1 <br> 5 <br> 10 <br> 25 <br> 50
+      <br> Greutatea monedei, grame
+      <br> 1 <br> 2<br> 3 <br> 4 <br> 5
+      
+      
+    </div>
+
+    <h2 class="impl-h">Implementare C#</h2>
+
+    <div class="code-toggle">
+      <div class="code-bar">problemaM1.8.cs</div>
+      <button class="toggle-btn" onclick="toggleCode('codem1.8', this)">▶ Afișează codul</button>
+    </div>
+    <div class="collapsible-code" id="codem1.8">
+      <div class="code-wrap">
+        <pre>using System;
+
+class Program
+{
+    static void Main()
+    {
+        int N, G;
+        Console.Write("INTRODU O VALOARE PENTRU N = ");
+        N = int.Parse(Console.ReadLine());
+        Console.Write("INTRODU O VALOARE PENTRU G = ");
+        G = int.Parse(Console.ReadLine());
+
+        int[] valoare = { 1, 5, 10, 25, 50 };
+        int[] greutate = { 1, 2, 3, 4, 5 };
+
+        int sumaMinima = -1;
+
+        for (int a = 0; a <= N; a++)
+        {
+            for (int b = 0; b <= N - a; b++)
+            {
+                for (int c = 0; c <= N - a - b; c++)
+                {
+                    for (int d = 0; d <= N - a - b - c; d++)
+                    {
+                        int e = N - a - b - c - d;
+
+                        int greutateTotal = a * greutate[0] + b * greutate[1] + c * greutate[2] + d * greutate[3] + e * greutate[4];
+
+                        if (greutateTotal == G)
+                        {
+                            int suma = a * valoare[0] + b * valoare[1] + c * valoare[2] + d * valoare[3] + e * valoare[4];
+
+                            if (sumaMinima == -1 || suma < sumaMinima)
+                            {
+                                sumaMinima = suma;
+                            }
+                        }
+                    }
+                }
+            }
+        }
+
+        if (sumaMinima == -1)
+            Console.WriteLine("Nu exista solutie!!!");
+        else
+            Console.WriteLine("S(suma minima)= " + sumaMinima);
+    }
+}
+</pre>
+      </div>
+    </div>
+  </div>
+
+   <div class="prob-panel" id="pm2.12">
+    <h2 class="section-h">Problema M2.12 - Tehnica Greedy</h2>
+
+    <div class="problem-box">
+      <strong>Condiția problemei:</strong><br><br>
+Al Bundy este în dificultate! Are n + 1 cutii de pantofi și n perechi de pantofi identificate
+prin valorile 1, 2, ..., n (n perechi sunt așezate în n cutii, iar o cutie este liberă). Dar, din păcate,
+pantofii nu se află la locurile lor. Până să vină Gary (șefa lui), Bundy trebuie să potrivească pantofii în
+cutii. Dar pentru că Gary poate să apară în orice clipă și Bundy nu vrea să fie prins că nu își face treaba
+cum trebuie, aranjarea pantofilor trebuie făcută rapid și în așa fel încât să nu trezească bănuieli; prin
+urmare, dacă scoate o pereche de pantofi dintr-o cutie, trebuie să o pună imediat în cutia liberă.
+Ajutați-l pe Al Bundy să aranjeze pantofii la locurile lor printr-un număr minim de mutări.
+Date de intrare: Prima linie a fișierului de intrare date.in conține numărul n de cutii. Linia a doua
+conține n + 1 numere distincte, separate prin câte un spațiu, reprezentând dispunerea inițială a
+perechilor de pantofi în cutiile numerotate de la 1 la n + 1. Printre cele n + 1 numere unul singur are
+valoarea 0 și corespunde cutiei goale. Linia a treia conține n + 1 numere separate prin câte un spațiu,
+reprezentând configurația finală cerută, în care valoarea 0 se află pe poziția căruia îi corespunde cutia
+goală.
+Date de ieșire: Fișierul de ieșire date.out va conține pe prima linie un număr întreg k, reprezentând
+numărul minim de mutări.
+<br>
+Restricții și precizări:
+<br>
+- 1 < n < 100.
+<br>
+Exemplu:
+<br>
+date.in
+<br>
+4
+<br>
+3 4 1 0 2
+<br>
+4 0 2 1 3
+<br>
+date.out
+    </div>
+
+    <h2 class="impl-h">Implementare C#</h2>
+
+    <div class="code-toggle">
+      <div class="code-bar">problemaM2.12.cs</div>
+      <button class="toggle-btn" onclick="toggleCode('codem2.12', this)">▶ Afișează codul</button>
+    </div>
+    <div class="collapsible-code" id="codem2.12">
+      <div class="code-wrap">
+        <pre>
+using System;
+using System.IO;
+
+class Program
+{
+    static void Main()
+    {
+        string[] linii = File.ReadAllLines("date.in.txt");
+
+        int n = int.Parse(linii[0].Trim());
+
+        string[] p1 = linii[1].Trim().Split(' ');
+        string[] p2 = linii[2].Trim().Split(' ');
+
+        int[] cutii = new int[n + 2];
+        int[] final = new int[n + 2];
+
+        for (int i = 1; i <= n + 1; i++)
+            cutii[i] = int.Parse(p1[i - 1]);
+
+        for (int i = 1; i <= n + 1; i++)
+            final[i] = int.Parse(p2[i - 1]);
+
+        int[] pozitie = new int[n + 1];
+        for (int i = 1; i <= n + 1; i++)
+            if (cutii[i] != 0)
+                pozitie[cutii[i]] = i;
+
+        int[] destinatie = new int[n + 2];
+        for (int i = 1; i <= n + 1; i++)
+            if (final[i] != 0)
+                destinatie[final[i]] = i;
+
+        int gol = 0;
+        for (int i = 1; i <= n + 1; i++)
+            if (cutii[i] == 0)
+                gol = i;
+
+        int golFinal = 0;
+        for (int i = 1; i <= n + 1; i++)
+            if (final[i] == 0)
+                golFinal = i;
+
+        int mutari = 0;
+
+        bool gata = false;
+        while (!gata)
+        {
+            if (gol == golFinal)
+            {
+                bool ok = true;
+                for (int i = 1; i <= n + 1; i++)
+                    if (cutii[i] != final[i])
+                    {
+                        ok = false;
+                        int perecheDeMutat = final[gol];
+                        int deUnde = pozitie[perecheDeMutat];
+
+                        cutii[gol] = perecheDeMutat;
+                        cutii[deUnde] = 0;
+                        pozitie[perecheDeMutat] = gol;
+                        gol = deUnde;
+                        mutari++;
+                        break;
+                    }
+                if (ok) gata = true;
+            }
+            else
+            {
+                int trebuieMutat = final[gol];
+                int deUnde = pozitie[trebuieMutat];
+
+                cutii[gol] = trebuieMutat;
+                cutii[deUnde] = 0;
+                pozitie[trebuieMutat] = gol;
+                gol = deUnde;
+                mutari++;
+            }
+        }
+
+        File.WriteAllText("date.out.txt", mutari.ToString());
+    }
+}
+</pre>
+      </div>
+    </div>
+  </div>
+
+     <div class="prob-panel" id="pm3.12">
+    <h2 class="section-h">Problema M3.12 - Tehnica Reluării</h2>
+
+    <div class="problem-box">
+      <strong>Condiția problemei:</strong><br><br>
+        Se dă o permutare a primelor n numere naturale. Se cer toate permutările care se pot obține din
+        aceasta încât nici o succesiune de două numere, existentă în permutarea inițială, să nu mai existe în
+        noile permutări.
+    </div>
+
+    <h2 class="impl-h">Implementare C#</h2>
+
+    <div class="code-toggle">
+      <div class="code-bar">problemaM3.12.cs</div>
+      <button class="toggle-btn" onclick="toggleCode('codem3.12', this)">▶ Afișează codul</button>
+    </div>
+    <div class="collapsible-code" id="codem3.12">
+      <div class="code-wrap">
+        <pre>
+using System;
+
+class Program
+{
+    static int n;
+    static int[] init;
+    static int[] perm;
+    static bool[] folosit;
+    static int count = 0;
+
+    static bool Valid(int k)
+    {
+        for (int i = 1; i < n; i++)
+        {
+            if (init[i] == perm[k - 1] && init[i + 1] == perm[k])
+                return false;
+        }
+        return true;
+    }
+
+    static void Back(int k)
+    {
+        for (int v = 1; v <= n; v++)
+        {
+            if (!folosit[v])
+            {
+                perm[k] = v;
+                if (k == 1 || Valid(k))
+                {
+                    folosit[v] = true;
+                    if (k == n)
+                    {
+                        count++;
+                        for (int i = 1; i <= n; i++)
+                            Console.Write(perm[i] + " ");
+                        Console.WriteLine();
+                    }
+                    else
+                    {
+                        Back(k + 1);
+                    }
+                    folosit[v] = false;
+                }
+            }
+        }
+    }
+
+    static void Main()
+    {
+        Console.Write("n = ");
+        n = int.Parse(Console.ReadLine());
+
+        init = new int[n + 1];
+        perm = new int[n + 1];
+        folosit = new bool[n + 1];
+
+        Console.Write("permutarea initiala (exemplu: 1 2 3): ");
+        string[] tokens = Console.ReadLine().Split(' ');
+        for (int i = 1; i <= n; i++)
+            init[i] = int.Parse(tokens[i - 1]);
+
+        Console.WriteLine("\npermutarile valide:");
+        Back(1);
+        Console.WriteLine("\nnr. total de permutari: " + count);
+    }
+}
+</pre>
+      </div>
+    </div>
+  </div>
+
+    <div class="prob-panel" id="pm3.40">
+    <h2 class="section-h">Problema M3.40 - Tehnica Reluării</h2>
+
+    <div class="problem-box">
+      <strong>Condiția problemei:</strong><br><br>
+        Generarea submulțimilor unei mulțimi. Generarea submulțimilor unei mulțimi A cu n elemente
+se poate face cu ajutorul algoritmului de generare a combinărilor, apelându-le repetat cu valorile 1, 2,
+..., n pentru a genera submulțimile cu un element, apoi cele cu două elemente, apoi cu 3 elemente etc.
+Această modalitate de rezolvare este și mai complicată și mai puțin eficientă decât următoarea, care se
+bazează pe generarea produsului cartezian {0,1}n. Această a doua metodă este eficientă deoarece
+generează 2n soluții, adică exact atâtea câte submulțimi are o mulțime cu n elemente.
+Așadar, generăm toate combinațiile de lungime n cu valorile 0 și 1. Pentru fiecare combinație
+parcurgem soluția X și afișăm elementele din mulțimea A cărora le corespund valori 1 în X. Astfel,
+pentru combinația 001011 vom afișa elementele de pe pozițiile 3, 5 și 6 din mulțimea inițială.
+    </div>
+
+    <h2 class="impl-h">Implementare C#</h2>
+
+    <div class="code-toggle">
+      <div class="code-bar">problemaM3.40.cs</div>
+      <button class="toggle-btn" onclick="toggleCode('codem3.40', this)">▶ Afișează codul</button>
+    </div>
+    <div class="collapsible-code" id="codem3.40">
+      <div class="code-wrap">
+        <pre>
+using System;
+
+class Program
+{
+    static int n;
+    static int[] a;
+    static int[] x;
+
+    static void Afisare()
+    {
+        Console.Write("{ ");
+        for (int i = 1; i <= n; i++)
+            if (x[i] == 1)
+                Console.Write(a[i] + " ");
+        Console.WriteLine("}");
+    }
+
+    static void Back(int k)
+    {
+        for (int v = 0; v <= 1; v++)
+        {
+            x[k] = v;
+            if (k == n)
+            {
+                Afisare();
+            }
+            else
+            {
+                Back(k + 1);
+            }
+        }
+    }
+
+    static void Main()
+    {
+        Console.Write("n = ");
+        n = int.Parse(Console.ReadLine());
+
+        a = new int[n + 1];
+        x = new int[n + 1];
+
+        Console.Write("elementele multimii: ");
+        string[] tokens = Console.ReadLine().Split(' ');
+        for (int i = 1; i <= n; i++)
+            a[i] = int.Parse(tokens[i - 1]);
+
+        Console.WriteLine("\nsubmultimile sunt:");
+        Back(1);
+    }
+</pre>
+      </div>
+    </div>
+  </div>
+
+       <div class="prob-panel" id="pm4.1">
+    <h2 class="section-h">Problema M4.1 - Aranjamente & combinări</h2>
+
+    <div class="problem-box">
+      <strong>Condiția problemei:</strong><br><br>
+        Să se genereze și să se numere toate numerele formate din p cifre distincte având cifrele
+        ordonate crescător.
+    </div>
+
+    <h2 class="impl-h">Implementare C#</h2>
+
+    <div class="code-toggle">
+      <div class="code-bar">problemaM4.1.cs</div>
+      <button class="toggle-btn" onclick="toggleCode('codem4.1', this)">▶ Afișează codul</button>
+    </div>
+    <div class="collapsible-code" id="codem4.1">
+      <div class="code-wrap">
+        <pre>
+using System;
+
+class Program
+{
+    static int p;
+    static int[] comb = new int[10];
+    static int contor = 0;
+
+    static void Combinari(int start, int nivel)
+    {
+        if (nivel == p)
+        {
+            for (int i = 0; i < p; i++)
+                Console.Write(comb[i]);
+            Console.WriteLine();
+            contor++;
+            return;
+        }
+
+        for (int c = start; c <= 9; c++)
+        {
+            comb[nivel] = c;
+            Combinari(c + 1, nivel + 1);
+        }
+    }
+
+    static void Main()
+    {
+        Console.Write("introduceti un numar pentru p = ");
+        p = int.Parse(Console.ReadLine());
+
+        Combinari(0, 0);
+
+        Console.WriteLine("nr total de numere: " + contor);
+    }
+}
+</pre>
+      </div>
+    </div>
+  </div>
+
+  <div class="prob-panel" id="pm5.14">
+    <h2 class="section-h">Problema M5.14 - Tehnica Despare și Stăpânește</h2>
+
+    <div class="problem-box">
+      <strong>Condiția problemei:</strong><br><br>
+        Folosind metoda divide et impera, scrieți o funcție care să determine dacă un tablou cu
+        elemente întregi este ordonat crescător.
+    </div>
+
+    <h2 class="impl-h">Implementare C#</h2>
+
+    <div class="code-toggle">
+      <div class="code-bar">problemaM5.14.cs</div>
+      <button class="toggle-btn" onclick="toggleCode('codem5.14', this)">▶ Afișează codul</button>
+    </div>
+    <div class="collapsible-code" id="codem5.14">
+      <div class="code-wrap">
+        <pre>
+using System;
+
+class Program
+{
+    static int[] v = { 1, 2, 3, 4, 5 };
+
+    static bool EsteOrdonat(int st, int dr)
+    {
+        if (st >= dr)
+            return true;
+
+        int mij = (st + dr) / 2;
+
+        if (!EsteOrdonat(st, mij))
+            return false;
+
+        if (!EsteOrdonat(mij + 1, dr))
+            return false;
+
+        return v[mij] <= v[mij + 1];
+    }
+
+    static void Main()
+    {
+        if (EsteOrdonat(0, v.Length - 1))
+            Console.WriteLine("- tabloul este ordonat crescator!");
+        else
+            Console.WriteLine("- tabloul NU este ordonat crescator!!");
+    }
+}
+</pre>
+      </div>
+    </div>
+  </div>
+
+   <div class="prob-panel" id="pm6.12">
+    <h2 class="section-h">Problema M6.12 - Tehnica Programării Dinamice</h2>
+
+    <div class="problem-box">
+      <strong>Condiția problemei:</strong><br><br>
+        Se citește o matrice pătratică de ordin n formată din numere naturale.
+        Se calculează sume pornind de pe prima linie prin deplasări în vecinii de sub și din dreapta. Găsiți
+        suma maximă care se poate calcula astfel și care sunt valorile din care se obține suma maximă.
+        <br>
+        Exemplu:
+        <br>
+        n=4
+        <br>
+        7 1 5 8
+        <br>
+        3 5 6 1
+        <br>
+        6 3 4 8
+        <br>
+        5 6 1 4
+        <br>
+    </div>
+
+    <h2 class="impl-h">Implementare C#</h2>
+
+    <div class="code-toggle">
+      <div class="code-bar">problemaM6.12.cs</div>
+      <button class="toggle-btn" onclick="toggleCode('codem6.12', this)">▶ Afișează codul</button>
+    </div>
+    <div class="collapsible-code" id="codem6.12">
+      <div class="code-wrap">
+        <pre>
+using System;
+
+class Program
+{
+    static void Main()
+    {
+        Console.Write("n= ");
+        int n = int.Parse(Console.ReadLine());
+
+        int[,] a = new int[n, n];
+        int[,] dp = new int[n, n];
+
+        for (int i = 0; i < n; i++)
+        {
+            Console.WriteLine("!!! introduceti cifrele cu spatiere intre ele !!!");
+            Console.Write("Linia " + (i + 1) + ": ");
+            string[] parts = Console.ReadLine().Split(new char[] { ' ', '\t' }, StringSplitOptions.RemoveEmptyEntries);
+            for (int j = 0; j < n; j++)
+                a[i, j] = int.Parse(parts[j]);
+        }
+
+        for (int j = 0; j < n; j++)
+            dp[0, j] = a[0, j];
+
+        for (int i = 1; i < n; i++)
+        {
+            for (int j = 0; j < n; j++)
+            {
+                dp[i, j] = dp[i - 1, j];
+                if (j > 0 && dp[i - 1, j - 1] > dp[i, j])
+                    dp[i, j] = dp[i - 1, j - 1];
+                dp[i, j] += a[i, j];
+            }
+        }
+
+        int sumaMax = dp[n - 1, 0];
+        int colMax = 0;
+        for (int j = 1; j < n; j++)
+        {
+            if (dp[n - 1, j] > sumaMax)
+            {
+                sumaMax = dp[n - 1, j];
+                colMax = j;
+            }
+        }
+
+        Console.WriteLine("suma maxima este " + sumaMax);
+
+        int[] drum = new int[n];
+        drum[n - 1] = a[n - 1, colMax];
+        int col = colMax;
+
+        for (int i = n - 2; i >= 0; i--)
+        {
+            if (col > 0 && dp[i, col - 1] > dp[i, col])
+                col = col - 1;
+            drum[i] = a[i, col];
+        }
+
+        Console.Write("si se obtine din valorile:");
+        for (int i = 0; i < n; i++)
+            Console.Write(" " + drum[i]);
+        Console.WriteLine();
+    }
+}
+</pre>
+      </div>
+    </div>
+  </div>
+
+    <div class="prob-panel" id="pm6.15">
+    <h2 class="section-h">Problema M6.15 - Tehnica Programării Dinamice</h2>
+
+    <div class="problem-box">
+      <strong>Condiția problemei:</strong><br><br>
+        Se citește un număr natural n și apoi un vector cu n elemente numere întregi. Determinați
+        secvența din vector care are suma elementelor maximă.
+        <br>
+        Exemplu:
+        <br>
+        n=9
+        <br>
+        -2 1 -3 3 -1 4 -6 2 3
+    </div>
+
+    <h2 class="impl-h">Implementare C#</h2>
+
+    <div class="code-toggle">
+      <div class="code-bar">problemaM6.15.cs</div>
+      <button class="toggle-btn" onclick="toggleCode('codem6.15', this)">▶ Afișează codul</button>
+    </div>
+    <div class="collapsible-code" id="codem6.15">
+      <div class="code-wrap">
+        <pre>
+using System;
+
+class Program
+{
+    static void Main()
+    {
+        Console.Write("n= ");
+        int n = int.Parse(Console.ReadLine());
+
+        int[] v = new int[n];
+        Console.WriteLine("!!! introduceti cifrele cu spatiere intre ele !!!");
+        Console.Write("Vectorul: ");
+        string[] parts = Console.ReadLine().Split(new char[] { ' ', '\t' }, StringSplitOptions.RemoveEmptyEntries);
+        for (int i = 0; i < n; i++)
+            v[i] = int.Parse(parts[i]);
+
+        int[] dp = new int[n];
+        dp[0] = v[0];
+
+        for (int i = 1; i < n; i++)
+        {
+            if (dp[i - 1] + v[i] > v[i])
+                dp[i] = dp[i - 1] + v[i];
+            else
+                dp[i] = v[i];
+        }
+
+        int sumaMax = dp[0];
+        int sfarsit = 0;
+        for (int i = 1; i < n; i++)
+        {
+            if (dp[i] > sumaMax)
+            {
+                sumaMax = dp[i];
+                sfarsit = i;
+            }
+        }
+
+        int start = sfarsit;
+        while (start > 0 && dp[start - 1] > 0)
+            start--;
+
+        Console.Write("secventa de suma maxima este");
+        for (int i = start; i <= sfarsit; i++)
+            Console.Write(" " + v[i]);
+        Console.WriteLine(" si are suma " + sumaMax);
+    }
+}
+</pre>
+      </div>
+    </div>
+  </div>
+
+</section>
+
+<section id="unitate">
+  <div class="page-title">Unitatea de învățare analizată</div>
+  <h1 class="big">Relațiile dintre clase: Agregarea, Compoziția și Dependența</h1>
+
+  <div class="theory-block">
+    <h3>Definiție și noțiuni de bază</h3>
+    <p>În Programarea Orientată pe Obiecte (POO), relațiile dintre clase descriu modul în care obiectele colaborează și interacționează între ele. Aceste relații permit organizarea eficientă a codului și modelarea situațiilor din lumea reală.
+    <br>
+<ul>
+    <strong>Cele mai importante relații dintre clase sunt:</strong>
+    <li>Dependența (Dependency)</li>
+    <li>Agregarea (Aggregation)</li>
+    <li>Compoziția (Composition)</li>
+</ul>
+</p>
+<br>
+<strong>Noțiuni de bază:</strong>
+<P><strong>Dependența -</strong> reprezintă cea mai simplă relație dintre clase. Ea apare atunci când o clasă utilizează temporar serviciile unei alte clase pentru a executa o anumită operație. Obiectul utilizat nu este deținut permanent, ci este folosit doar atunci când este necesar. Această relație este caracterizată printr-o legătură slabă între clase.</P>
+<P><strong>Agregarea -</strong> este o relație de tip «are un». În cadrul acestei relații, un obiect conține alte obiecte, însă acestea pot exista independent. De exemplu, o universitate conține studenți, însă studenții continuă să existe chiar dacă universitatea nu mai există. Agregarea oferă flexibilitate și permite reutilizarea obiectelor.</P>
+<p><strong>Compoziția -</strong> este o formă mai puternică a agregării. În acest caz, obiectele componente nu pot exista fără obiectul principal. Un exemplu este relația dintre o mașină și motorul acesteia. Dacă mașina este distrusă, motorul asociat nu mai există în cadrul aplicației. Compoziția oferă un control mai mare asupra componentelor.</p>
+  </div>
+
+  <div class="theory-block">
+    <h3>Rolul și importanța în programare</h3>
+    <p>Relațiile dintre clase au un rol foarte important în dezvoltarea aplicațiilor software. Acestea contribuie la organizarea codului, la reutilizarea componentelor și la dezvoltarea unor programe mai ușor de întreținut. De asemenea, permit împărțirea aplicațiilor complexe în componente mai simple și mai ușor de gestionat.</p>
+  </div>
+
+  <div class="theory-block">
+    <h3>Caracteristici principale</h3>
+        <ul>
+            <li>Dependența reprezintă o utilizare temporară între două clase.</li>
+            <li>Agregarea reprezintă o relație de tip „are un”, în care obiectele pot exista independent.</li>
+            <li>Compoziția reprezintă o relație puternică de apartenență, în care obiectele componente nu pot exista fără obiectul principal.</li>
+        </ul>
+  </div>
+
+   <div class="theory-block">
+    <h3>Situații practice de aplicare</h3>
+<p><b>Dependența</b><br>este utilizată atunci când o clasă folosește serviciile altei clase într-o metodă.</p>
+<p><b>Agregarea</b><br>este utilizată atunci când un obiect conține alte obiecte independente.</p>
+<p><b>Compoziția </b><br>este utilizată atunci când obiectele componente sunt create și gestionate exclusiv de obiectul principal.</p>
+<p><h5>Exemple de utilizare: </h5>jocuri video, magazine online, sisteme de rezervare, aplicații bancare, etc.</p>
+  </div>
+
+
+  <div class="theory-block">
+    <h3>Avantaje și dezavantaje</h3>
+    <div class="info-grid">
+      <div class="card" style="border-left:3px solid #27ae60;">
+        <p><strong>✔ Avantaje</strong></p>
+        <ul>
+          <li>Relațiile dintre clase contribuie la organizarea mai bună a codului</li>
+          <li>Acestea permit reutilizarea componentelor software</li>
+          <li>Facilitează dezvoltarea și întreținerea aplicațiilor</li>
+          <li>Ajută la modelarea situațiilor din lumea reală</li>
+          <li>Cresc flexibilitatea și modularitatea programelor</li>
+        </ul>
+      </div>
+      <div class="card" style="border-left:3px solid var(--accent);">
+        <p><strong>✘ Dezavantaje</strong></p>
+        <ul>
+          <li>Utilizarea incorectă poate crește complexitatea codului</li>
+          <li>Pot apărea dependențe nedorite între clase</li>
+          <li>Structura aplicației poate deveni mai greu de înțeles</li>
+          <li>Procesul de depanare poate fi mai dificil</li>
+          <li>Gestionarea relațiilor complexe necesită experiență și atenție</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <div class="theory-block">
+    <h3>Exemplu compoziție</h3>
+    <div class="code-wrap">
+      <div class="code-bar">compozitie.cs</div>
+      <pre>
+        class Motor
+{
+}
+
+class Masina
+{
+    private Motor motor;
+
+    public Masina()
+    {
+        motor = new Motor();
+    }
+}    
+</pre>
+
+    </div>
+  </div>
+
+  <div>
+    <strong>Explicație:</strong>
+    <p class="theory">În acest exemplu, obiectul Motor este creat direct în interiorul clasei Mașină. Existența motorului este controlată complet de mașină, iar fără aceasta motorul nu are sens în cadrul aplicației. Aceasta este o relație de compoziție.</p>
+  </div>
+
+    <div class="theory-block">
+    <h3>Exemplu dependență</h3>
+    <div class="code-wrap">
+      <div class="code-bar">dependeta.cs</div>
+      <pre>class Imprimanta
+{
+    public void Afiseaza()
+    {
+        Console.WriteLine("Document imprimat");
+    }
+}
+
+class Calculator
+{
+    public void Tipareste(Imprimanta imprimanta)
+    {
+        imprimanta.Afiseaza();
+    }
+    
+}</pre>
+
+    </div>
+  </div>
+
+  <div>
+    <strong>Explicație:</strong>
+    <p class="theory">În acest exemplu, clasa Calculator utilizează obiectul Imprimantă pentru afișarea unui mesaj. Calculatorul nu creează și nu stochează permanent obiectul Imprimantă, ci îl folosește doar în cadrul metodei Tipareste. Acesta este un exemplu tipic de dependență.</p>
+  </div>
+
+    <div class="theory-block">
+    <h3>Exemplu agregare</h3>
+    <div class="code-wrap">
+      <div class="code-bar">agregare.cs</div>
+      <pre>
+
+        class Student
+{
+    public string Nume;
+}
+
+class Universitate
+{
+    public List<Student> Studenti = new List<Student>();
+}
+    </pre>
+
+    </div>
+  </div>
+
+  <div>
+    <strong>Explicație:</strong>
+    <p class="theory">În acest exemplu, clasa Universitate conține o listă de studenți. Studenții pot exista independent de universitate, iar universitatea doar păstrează referințe către aceștia. Din acest motiv, relația dintre cele două clase este una de agregare.</p>
+  </div>
+
+  <div class="theory-block">
+    <h3>Concluzii</h3>
+    <p><strong>Obeservații personale: </strong>Relațiile dintre clase sunt foarte importante în Programarea Orientată pe Obiecte deoarece permit organizarea eficientă a codului și colaborarea dintre obiecte. Prin utilizarea lor corectă se pot dezvolta aplicații mai clare și mai ușor de întreținut.</p>
+    <p><strong>Dificultăți des întâlnite: </strong>Principala dificultate întâlnită în studierea acestui subiect este diferențierea dintre agregare și compoziție, deoarece ambele descriu relații de tip „are un”. Înțelegerea nivelului de dependență dintre obiecte este esențială pentru alegerea relației potrivite.</p>
+    <p><strong>Importanța relațiilor în dezvoltarea aplicaților web:</strong> Relațiile dintre clase contribuie la reutilizarea codului, la creșterea flexibilității aplicațiilor și la dezvoltarea unor sisteme software bine structurate. Aceste concepte sunt utilizate frecvent în aplicațiile moderne și reprezintă o bază importantă pentru orice programator.</p>
+</div>
+</section>
+
+<section id="experiente">
+  <div class="page-title">Experiențe acumulate</div>
+  <h1 class="big">Ce am învățat?</h1>
+
+  <div class="exp-item">
+    <div class="exp-num">01</div>
+    <div class="exp-text">
+      <h3>Aplicarea tehnicilor de programare</h3>
+      <p>Pe parcursul celor 10 zile am rezolvat probleme diverse, de la structuri de date, până la programare orientată pe obiecte. Fiecare problemă m-a ajutat să înțeleg cum se traduce o cerință greu de înțeles în cod funcțional.</p>
+    </div>
+  </div>
+
+  <hr class="ink">
+
+  <div class="exp-item">
+    <div class="exp-num">02</div>
+    <div class="exp-text">
+      <h3>Înțelegerea recursivității și limitele ei</h3>
+      <p>Problema monedelor mi-a arătat că recursivitatea fără optimizare devine ineficientă pentru valori mari. Am realizat importanța memoizării și a programării dinamice ca soluție practică.</p>
+    </div>
+  </div>
+
+  <hr class="ink">
+
+  <div class="exp-item">
+    <div class="exp-num">03</div>
+    <div class="exp-text">
+      <h3>Disciplina</h3>
+      <p>Completarea zilnică a agendei m-a învățat să documentez tot ce fac, un lucru important în orice echipă de dezvoltare software.</p>
+    </div>
+  </div>
+
+  <hr class="ink">
+
+  <div class="exp-item">
+    <div class="exp-num">04</div>
+    <div class="exp-text">
+      <h3>Elaborarea paginilor web</h3>
+      <p>Crearea acestui raport în HTML mi-a permis să exersez structurarea unui document web și aplicarea stilizării CSS, skill-uri utile indiferent de direcția profesională aleasă.</p>
+    </div>
+  </div>
+
+  <hr class="ink">
+
+  <div class="card" style="margin-top:32px; border-left:4px solid var(--ink);">
+    <p style="font-family:'IBM Plex Mono',monospace; font-size:13px; line-height:1.8; color:#555;">
+      DECLARAȚIE: Subsemnatul, <strong>Ghilescu Lucian</strong>, declar pe proprie răspundere că materialele prezentate în acest raport se referă la propriile activități și realizări, în caz contrar urmând să suport consecințele, în conformitate cu legislația în vigoare.
+    </p>
+    <br>
+    <p style="font-family:'IBM Plex Mono',monospace; font-size:12px; color:#888;">
+      Data: 08.06.2026 &nbsp;&nbsp;&nbsp; 
+      Nume, Prenume: Ghilescu Lucian &nbsp;&nbsp;&nbsp;
+      Semnătura: 
+      <img src="semnatura.png" style="height:35px;">
+    </p>
+  </div>
+</section>
+
+<footer>
+  © 2026 · Ghilescu Lucian
+</footer>
+
+<script>
+  function show(id, btn) {
+    document.querySelectorAll('section').forEach(s => s.classList.remove('active'));
+    document.querySelectorAll('nav button').forEach(b => b.classList.remove('active'));
+    document.getElementById(id).classList.add('active');
+    btn.classList.add('active');
+  }
+
+  function showProb(id, btn) {
+    document.querySelectorAll('.prob-panel').forEach(p => p.classList.remove('active'));
+    document.querySelectorAll('.prob-tab').forEach(b => b.classList.remove('active'));
+    document.getElementById(id).classList.add('active');
+    btn.classList.add('active');
+  }
+
+  function toggleCode(id, btn) {
+    var block = document.getElementById(id);
+    var open = block.classList.toggle('open');
+    btn.textContent = open ? '▼ Ascunde codul' : '▶ Afișează codul';
+  }
+</script>
+</body>
+</html>
